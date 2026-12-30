@@ -62,3 +62,7 @@ It uses self-created simulated e-commerce data to organise operational activitie
 ## Dataset Disclaimer
 
 All data used in this project is self-created simulated e-commerce data for educational and portfolio demonstration purposes. This project is not connected to a live Amazon Seller Central account.
+
+
+<img width="1141" height="649" alt="WhatsApp Image 2026-12-30 at 5 01 58 PM" src="https://github.com/user-attachments/assets/24bae042-5d58-4cb4-b3ee-1233a036b563" />
+
